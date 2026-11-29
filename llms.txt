@@ -1,12 +1,12 @@
 # Taj Web Studio
 > AI-powered web design studio for small businesses. Strategy-first websites, built fast.
-> Serves local businesses and care providers (hospice, home care, clinics). Southern California & remote.
+> Serves local businesses. Southern California & remote.
 
 ## Key pages
 - [Home](https://tajwebstudio.com/): what we do and who we help
-- [Healthcare websites](https://tajwebstudio.com/healthcare.html): compliance-aware sites for hospice, home care & clinics
 - [Pricing](https://tajwebstudio.com/pricing.html): builds $1,500–$12,000+ (recommended: Growth, $4,000–$6,000); monthly care plans $400–500
-- [Answers](https://tajwebstudio.com/answers.html): website costs, why healthcare AI citation is concentrated in six domains, SEO vs AEO vs GEO explained
+- [Answers](https://tajwebstudio.com/answers.html): website costs, how AI tools decide which businesses to name, SEO vs AEO vs GEO explained
+- [Accessibility](https://tajwebstudio.com/accessibility.html): how this site is tested for accessibility, and how to report a barrier
 - [Book a free discovery call](https://tajwebstudio.com/book.html): free 30-minute consultation
 
 ## Contact

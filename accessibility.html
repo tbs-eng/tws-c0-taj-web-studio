@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessibility | Taj Web Studio</title>
+<meta name="description" content="How tajwebstudio.com is tested for accessibility, what is known not to work yet, and how to tell me about a barrier.">
+<link rel="canonical" href="https://tajwebstudio.com/accessibility.html">
+<!-- social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Taj Web Studio">
+<meta property="og:title" content="Accessibility">
+<meta property="og:description" content="How tajwebstudio.com is tested for accessibility, what is known not to work yet, and how to tell me about a barrier.">
+<meta property="og:url" content="https://tajwebstudio.com/accessibility.html">
+<meta property="og:image" content="https://tajwebstudio.com/assets/og-card-2026-09.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Taj Web Studio — built around how your customers decide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Accessibility">
+<meta name="twitter:description" content="How tajwebstudio.com is tested for accessibility, what is known not to work yet, and how to tell me about a barrier.">
+<meta name="twitter:image" content="https://tajwebstudio.com/assets/og-card-2026-09.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=7">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6H2BL4L3NL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6H2BL4L3NL');
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><img src="assets/logo-horizontal-notagline.svg" alt="Taj Web Studio"></a>
+    <nav id="site-nav">
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="answers.html">Answers</a>
+      <a href="about.html">About</a>
+      <a class="nav-cta" href="book.html">Book a call</a>
+    </nav>
+    <a class="btn btn-gold" href="book.html">Book a Call</a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+  </div>
+<script>(function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Open menu');});})();</script>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-wrap">
+    <img class="arch-bg" src="assets/logo-mark.svg" alt="" aria-hidden="true">
+    <p class="eyebrow">Accessibility</p>
+    <h1>This site should work for everyone.</h1>
+    <p class="sub">Whether you use a keyboard, a screen reader, zoom or high contrast, you should be able to read
+    every page and reach me. Here is how I test that, and how to tell me when it fails.</p>
+  </div>
+</section>
+
+<div class="wrap">
+
+  <article>
+    <h2>What I aim for</h2>
+    <p>I aim to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at level AA, the standard most widely
+    used for websites. I don't claim the site is perfect: I test it, fix what I find, and show the date here.</p>
+  </article>
+
+  <article>
+    <h2>How this site was tested</h2>
+    <p><strong>Automated check:</strong> 29 November 2026, every page, desktop and phone, with axe-core (a free, widely used testing tool).
+    Automated tools find only part of the problems, so they are a starting point, not the answer.</p>
+    <p><strong>Automated result:</strong> no failures found.</p>
+    <p><strong>Hand check:</strong> every page, using only the keyboard and with the NVDA screen reader on
+    Windows. Scheduled for the week of 30 November 2026; this line will show the date once it's done.</p>
+  </article>
+
+  <article>
+    <h2>Known gaps</h2>
+    <p>None found by the automated check. The hand check may find more, and anything it finds will be listed here until it is fixed.</p>
+    <p>Booking a call uses Calendly, which runs its own pages. If Calendly doesn't work for you, email or call
+    me and I'll book the time myself.</p>
+  </article>
+
+  <article>
+    <h2>Found a barrier? Tell me</h2>
+    <p>If anything on this site is hard to use, or you need something in another format, email
+    <a href="mailto:leo@tajwebstudio.com"><strong>leo@tajwebstudio.com</strong></a> or call
+    <a href="tel:+16197365065"><strong>(619) 736-5065</strong></a>. Tell me the page and what happened. I'll
+    reply within two business days, and fix it or give you the information another way.</p>
+    <p class="answer-date">Last updated 29 November 2026</p>
+  </article>
+
+</div>
+
+<section class="dark cta-band" style="margin-top:40px">
+  <div class="wrap">
+    <p class="eyebrow">Questions?</p>
+    <h2>Just ask.</h2>
+    <p class="sub">Accessibility questions get the same plain-language answers as everything else.</p>
+    <a class="btn btn-gold" href="mailto:leo@tajwebstudio.com">Email leo@tajwebstudio.com</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="assets/logo-horizontal-reversed.svg" alt="Taj Web Studio">
+        <p>Strategy-first websites for local businesses, built around how your customers actually decide.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Pricing</a>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <a href="book.html">Book a free call</a>
+        <a href="mailto:leo@tajwebstudio.com">leo@tajwebstudio.com</a>
+        <a href="tel:+16197365065">(619) 736-5065</a>
+        <a href="answers.html">Answers hub</a>
+        <a href="about.html">About Leo</a>
+      </div>
+    </div>
+    <div class="base">
+      <span>© 2026 Taj Web Studio · Southern California & remote · <a href="privacy.html" style="display:inline">Privacy</a> · <a href="accessibility.html" style="display:inline">Accessibility</a></span>
+      <span class="tag">BUILT TO BE FOUND</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
