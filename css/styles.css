@@ -161,7 +161,8 @@ img.photo{width:100%;height:auto;padding:0;object-fit:cover;display:block}
 .skip-link{position:absolute;left:-9999px;top:0}
 .skip-link:focus{left:16px;top:16px;z-index:1000;background:var(--navy);color:#fff;padding:10px 16px;border-radius:6px;font-weight:600}
 /* Links inside running text: underlined so they don't rely on colour alone (hand check 1 Dec 2026) */
-main p a:not(.btn),main li a:not(.btn){color:var(--gold-text);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+main p a:not(.btn),main li a:not(.btn){color:var(--gold-text);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+main p a:not(.btn) strong,main p a:not(.btn) b,main li a:not(.btn) strong,main li a:not(.btn) b{color:inherit;font-weight:inherit}
 main p a:not(.btn):hover,main li a:not(.btn):hover{text-decoration-thickness:2px}
 section.dark p a:not(.btn),section.dark li a:not(.btn){color:var(--gold-b)}
 a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--gold-text);outline-offset:3px}
