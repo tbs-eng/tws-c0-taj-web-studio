@@ -4,8 +4,10 @@
 
 ## Key pages
 - [Home](https://tajwebstudio.com/): what we do and who we help
+- [Services](https://tajwebstudio.com/services.html): discovery, information architecture, the build, and the monthly care plan
 - [Pricing](https://tajwebstudio.com/pricing.html): builds $1,500–$12,000+ (recommended: Growth, $4,000–$6,000); monthly care plans $400–500
 - [Answers](https://tajwebstudio.com/answers.html): website costs, how AI tools decide which businesses to name, SEO vs AEO vs GEO explained
+- [About](https://tajwebstudio.com/about.html): Leo De Leon, who runs the studio on his own
 - [Accessibility](https://tajwebstudio.com/accessibility.html): how this site is tested for accessibility, and how to report a barrier
 - [Book a free discovery call](https://tajwebstudio.com/book.html): free 30-minute consultation
 
