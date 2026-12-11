@@ -4,6 +4,9 @@
 
 ## Key pages
 - [Home](https://tajwebstudio.com/): what we do and who we help
+- [Local businesses](https://tajwebstudio.com/local-businesses.html): websites for restaurants and cafés, trades, salons and studios, shops, chiropractors and dental offices across San Diego County
+- [Health care providers](https://tajwebstudio.com/healthcare.html): websites that answer patients' questions before they call; no patient portals or health records
+- [Website self-check](https://tajwebstudio.com/open-to-everyone.html): three quick phone checks for common accessibility barriers, plus a free one-page check
 - [Services](https://tajwebstudio.com/services.html): discovery, information architecture, the build, and the monthly care plan
 - [Pricing](https://tajwebstudio.com/pricing.html): builds $1,500–$12,000+ (recommended: Growth, $4,000–$6,000); monthly care plans $400–500
 - [Answers](https://tajwebstudio.com/answers.html): website costs, how AI tools decide which businesses to name, SEO vs AEO vs GEO explained
